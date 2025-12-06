@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Editar Cita</title>
+    <link rel="stylesheet" href="registrar_citas.css">
+</head>
+<body>
+
+<div class="container form-container">
+    <div class="card">
+        <h2 class="title">Editar Cita</h2>
+
+        <form id="formEditar">
+
+            <label for="paciente">Nombre del Paciente</label>
+            <select id="paciente" required></select>
+
+            <label for="medico">Médico</label>
+            <input type="text" id="medico" required>
+
+            <label for="fecha">Fecha</label>
+            <input type="date" id="fecha" required>
+
+            <label for="hora">Hora</label>
+            <input type="time" id="hora" required>
+
+            <label for="motivo">Motivo</label>
+            <textarea id="motivo" required></textarea>
+
+            <div class="actions-form">
+                <button type="button" class="btn-secondary"
+                    onclick="window.location.href='citas.html'">Cancelar</button>
+
+                <button type="submit" class="btn-primary">Guardar Cambios</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<script src="editar_cita.js"></script>
+</body>
+</html>

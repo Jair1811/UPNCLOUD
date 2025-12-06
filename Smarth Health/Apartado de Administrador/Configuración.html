@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Configuración - SmartHealth Cloud</title>
+    <link rel="stylesheet" href="Configuracion.css">
+</head>
+<body>
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <h2>Administrador</h2>
+        <a href="inicio.html" class="nav-item">Inicio</a>
+        <a href="Paciente.html" class="nav-item">Pacientes</a>
+        <a href="Citas.html" class="nav-item">Citas</a>
+        <a href="Reporte.html" class="nav-item">Reportes</a>
+        <a href="Configuración.html" class="nav-item active">Configuración</a>
+        <button class="btn-logout" onclick="logout()">Cerrar Sesión</button>
+    </div>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <div class="main">
+        <h1 class="title">Configuración del Sistema</h1>
+
+        <div class="card">
+            <h3>Datos del Administrador</h3>
+            <form id="formConfig">
+                <label for="nombreAdmin">Nombre:</label>
+                <input type="text" id="nombreAdmin" placeholder="Ingrese nombre">
+
+                <label for="correoAdmin">Correo:</label>
+                <input type="email" id="correoAdmin" placeholder="Ingrese correo">
+
+                <label for="passwordAdmin">Contraseña:</label>
+                <input type="password" id="passwordAdmin" placeholder="Ingrese nueva contraseña">
+
+                <div class="actions-form">
+                    <button type="button" class="btn-secondary" onclick="resetForm()">Cancelar</button>
+                    <button type="submit" class="btn-primary">Guardar Cambios</button>
+                </div>
+            </form>
+        </div>
+
+        <div class="card">
+            <h3>Preferencias Generales</h3>
+            <form id="formPrefs">
+                <label for="tema">Tema:</label>
+                <select id="tema">
+                    <option value="claro">Claro</option>
+                    <option value="oscuro">Oscuro</option>
+                </select>
+
+                <label for="notificaciones">Notificaciones:</label>
+                <select id="notificaciones">
+                    <option value="si">Activadas</option>
+                    <option value="no">Desactivadas</option>
+                </select>
+
+                <div class="actions-form">
+                    <button type="button" class="btn-secondary" onclick="resetPrefs()">Cancelar</button>
+                    <button type="submit" class="btn-primary">Guardar Preferencias</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="Configuracion.js"></script>
+</body>
+</html>

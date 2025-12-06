@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartHealth Cloud - Inicio Cliente</title>
+    <link rel="stylesheet" href="inicio_cliente.css">
+</head>
+<body>
+
+    <div class="sidebar">
+        <h2>Paciente</h2>
+        <div class="nav-item active">Inicio</div>
+        <a href="cliente_citas.html" class="nav-item">Agendar Cita</a>
+        <a href="cliente_reportes.html" class="nav-item">Mis Reportes</a>
+        <a href="cliente_config.html" class="nav-item">Configuración</a>
+        <button class="btn-logout" onclick="logout()">Cerrar Sesión</button>
+    </div>
+
+    <div class="main">
+        <h1 id="titulo-bienvenida">Bienvenido</h1>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Próxima Cita</h3>
+                <p id="proxima-cita">No tienes citas programadas.</p>
+            </div>
+
+            <div class="card">
+                <h3>Reportes Recientes</h3>
+                <p>No tienes reportes registrados.</p>
+            </div>
+
+            <div class="card">
+                <h3>Tu Información</h3>
+                <p id="info-cliente"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="inicio_cliente.js"></script>
+
+</body>
+</html>

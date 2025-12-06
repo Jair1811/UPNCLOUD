@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registro de Paciente - SmartHealth Cloud</title>
+    <link rel="stylesheet" href="registro.css" />
+</head>
+<body>
+
+    <div class="container">
+        <div class="card">
+            <h2 class="title">Registro de Paciente</h2>
+            <p class="subtitle">Crea tu cuenta para acceder al sistema</p>
+
+            <form id="form-registro">
+
+                <label>Nombre</label>
+                <input type="text" id="nombre" required>
+
+                <label>Apellidos</label>
+                <input type="text" id="apellidos" required>
+
+                <label>DNI</label>
+                <input type="text" id="dni" maxlength="8" required>
+
+                <label>Teléfono</label>
+                <input type="text" id="telefono" maxlength="9" required>
+
+                <label>Correo electrónico</label>
+                <input type="email" id="correo" required>
+
+                <label>Contraseña</label>
+                <input type="password" id="password" required>
+
+                <button type="submit" class="btn-registrar">Registrarse</button>
+
+                <p id="mensaje" class="mensaje"></p>
+                
+                <a href="login.html" class="link-login">¿Ya tienes cuenta? Inicia sesión</a>
+            </form>
+        </div>
+    </div>
+
+    <!-- Script como módulo -->
+    <script type="module" src="registro.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SmartHealth Cloud - Citas</title>
+    <link rel="stylesheet" href="Citas.css" />
+</head>
+<body>
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <h2>Administrador</h2>
+        <a href="inicio.html" class="nav-item">Inicio</a>
+        <a href="Paciente.html" class="nav-item">Pacientes</a>
+        <a href="citas.html" class="nav-item active">Citas</a>
+        <a href="Reporte.html" class="nav-item">Reportes</a>
+        <a href="Configuración.html" class="nav-item">Configuración</a>
+
+        <button class="btn-logout" onclick="logout()">Cerrar Sesión</button>
+    </div>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <div class="main">
+
+        <h1 class="title">Gestión de Citas</h1>
+
+        <div class="search-box">
+            <input type="text" id="buscar" placeholder="Buscar por nombre">
+        </div>
+
+        <table class="tabla-pacientes">
+            <thead>
+                <tr>
+                    <th>Paciente</th>
+                    <th>Fecha</th>
+                    <th>Hora</th>
+                    <th>Motivos</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+
+            <tbody id="citasTable"></tbody>
+        </table>
+
+    </div>
+
+    <footer class="footer-volver">
+        <a href="inicio.html" class="btn-volver">Volver</a>
+    </footer>
+        <footer class="footer-agregar">
+        <a href="registrar_cita.html" class="btn-agregar">Agregar</a>
+    </footer>
+    <script src="Citas.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartHealth Cloud - Agendar Cita</title>
+    <link rel="stylesheet" href="cliente_citas.css">
+</head>
+<body>
+
+    <div class="sidebar">
+        <h2>Paciente</h2>
+        <a href="inicio_cliente.html" class="nav-item">Inicio</a>
+        <div class="nav-item active">Agendar Cita</div>
+        <a href="cliente_reportes.html" class="nav-item">Mis Reportes</a>
+        <a href="cliente_config.html" class="nav-item">Configuración</a>
+        <button class="btn-logout" onclick="logout()">Cerrar Sesión</button>
+    </div>
+
+    <div class="main">
+        <h1>Agendar Cita</h1>
+        <div class="form-card">
+            <form id="form-cita">
+                <label>Fecha</label>
+                <input type="date" id="fecha" required>
+
+                <label>Hora</label>
+                <input type="time" id="hora" required>
+
+                <label>Médico</label>
+                <input type="text" id="medico" placeholder="Nombre del médico" required>
+
+                <button type="submit" class="btn-agendar">Agendar Cita</button>
+                <p id="mensaje-cita"></p>
+            </form>
+        </div>
+    </div>
+
+    <script src="cliente_citas.js"></script>
+</body>
+</html>

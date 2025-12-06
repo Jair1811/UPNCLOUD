@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrar Cita - SmartHealth Cloud</title>
+    <link rel="stylesheet" href="registrar_citas.css">
+</head>
+<body>
+
+    <div class="container form-container">
+        <div class="card">
+            <h2 class="title">Registrar Nueva Cita</h2>
+            <p class="subtitle">Complete los datos para agendar una nueva consulta</p>
+
+            <form id="formCita">
+
+                <!-- NOMBRE DEL PACIENTE -->
+                <label for="paciente">Nombre del Paciente</label>
+                <select id="paciente" required></select>
+
+                <!-- MÉDICO -->
+                <label for="medico">Médico Asignado</label>
+                <input type="text" id="medico" placeholder="Ej: Dra. Ana Martínez" required>
+
+                <!-- FECHA -->
+                <label for="fecha">Fecha</label>
+                <input type="date" id="fecha" required>
+
+                <!-- HORA -->
+                <label for="hora">Hora</label>
+                <input type="time" id="hora" required>
+
+                <!-- MOTIVO -->
+                <label for="motivo">Motivo</label>
+                <textarea id="motivo" placeholder="Escriba el motivo de la consulta" required></textarea>
+
+
+                <!-- BOTONES -->
+                <div class="actions-form">
+                    <button type="button" class="btn-secondary"
+                        onclick="window.location.href='citas.html'">
+                        Cancelar
+                    </button>
+
+                    <button type="submit" class="btn-primary">Guardar Cita</button>
+                </div>
+
+            </form>
+        </div>
+    </div>
+
+    <script src="Citas.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SmartHealth Cloud - Login Cliente</title>
+    <link rel="stylesheet" href="login_cliente.css" />
+</head>
+<body>
+
+    <div class="container">
+        <div class="card">
+            <h2 class="title">Inicio de Sesión</h2>
+            <p class="subtitle">Accede a tu cuenta de paciente</p>
+
+            <form id="form-login">
+                <label>Correo electrónico</label>
+                <input type="email" id="correo" required>
+
+                <label>Contraseña</label>
+                <input type="password" id="password" required>
+
+                <button type="submit" class="btn-login">Ingresar</button>
+                <button class="btn-volver" onclick="window.location.href='/index.html'">
+                Volver
+            </button>
+
+                <p id="mensaje" class="mensaje"></p>
+
+                <a href="registro.html" class="link-register">¿No tienes cuenta? Regístrate</a>
+            </form>
+            
+        </div>
+    </div>
+
+    <script type="module" src="login_cliente.js"></script>
+
+</body>
+</html>

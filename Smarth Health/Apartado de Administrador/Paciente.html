@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pacientes - Administrador</title>
+    <link rel="stylesheet" href="pacientes.css">
+</head>
+<body>
+
+    <div class="sidebar">
+        <h2>Administrador</h2>
+        <a href="inicio.html" class="nav-item">Inicio</a>
+        <a href="Paciente.html" class="nav-item">Pacientes</a>
+        <a href="citas.html" class="nav-item">Citas</a>
+        <a href="Reporte.html" class="nav-item">Reportes</a>
+        <a href="Configuración.html" class="nav-item">Configuración</a>
+        <button class="btn-logout" onclick="logout()">Cerrar Sesión</button>
+    </div>
+
+    <div class="main">
+
+        <h1 class="title">Pacientes Registrados</h1>
+
+        <div class="search-box">
+            <input type="text" id="buscar" placeholder="Buscar por nombre o correo...">
+        </div>
+
+        <table class="tabla-pacientes">
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>DNI</th>
+                    <th>Correo</th>
+                    <th>Teléfono</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+
+            <tbody id="lista-pacientes"></tbody>
+        </table>
+
+    </div>
+
+    <script src="pacientes.js"></script>
+
+</body>
+</html>

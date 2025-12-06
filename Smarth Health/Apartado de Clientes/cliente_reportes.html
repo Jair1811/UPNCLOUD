@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartHealth Cloud - Mis Reportes</title>
+    <link rel="stylesheet" href="cliente_reportes.css">
+</head>
+<body>
+
+    <div class="sidebar">
+        <h2>Paciente</h2>
+        <a class="nav-item" href="inicio_cliente.html">Inicio</a>
+        <a class="nav-item" href="cliente_citas.html">Agendar Cita</a>
+        <div class="nav-item active">Mis Reportes</div>
+        <a class="nav-item" href="cliente_config.html">Configuración</a>
+        <button class="btn-logout" onclick="logout()">Cerrar Sesión</button>
+    </div>
+
+    <div class="main">
+        <h1>Mis Reportes Médicos</h1>
+
+        <div id="lista-reportes" class="reportes-container">
+            <!-- Los reportes se cargarán dinámicamente -->
+        </div>
+
+        <p id="mensaje" class="mensaje"></p>
+    </div>
+
+    <script src="cliente_reportes.js"></script>
+
+</body>
+</html>

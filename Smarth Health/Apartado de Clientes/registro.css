@@ -1,0 +1,87 @@
+body {
+    margin: 0;
+    background: #f4f6fb;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.card {
+    background: #ffffff;
+    width: 380px;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+}
+
+.title {
+    margin: 0;
+    text-align: center;
+    font-size: 28px;
+    color: #0b2447;
+}
+
+.subtitle {
+    text-align: center;
+    color: #34495e;
+    margin-bottom: 25px;
+}
+
+form label {
+    display: block;
+    font-size: 14px;
+    margin: 12px 0 5px;
+    color: #333;
+}
+
+form input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #d0d0d0;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+.btn-registrar {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    background: #19376d;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-registrar:hover {
+    background: #0b2447;
+}
+
+.mensaje {
+    margin-top: 15px;
+    font-size: 14px;
+    text-align: center;
+    display: none;
+}
+
+.link-login {
+    display: block;
+    margin-top: 15px;
+    text-align: center;
+    text-decoration: none;
+    color: #19376d;
+    font-size: 14px;
+}
+
+.link-login:hover {
+    text-decoration: underline;
+}

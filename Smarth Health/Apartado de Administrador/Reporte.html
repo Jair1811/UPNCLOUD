@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartHealth Cloud - Reportes</title>
+    <link rel="stylesheet" href="Repoerte.css">
+</head>
+<body>
+    <div class="sidebar">
+        <h2>Administrador</h2>
+        <a href="inicio.html" class="nav-item">Inicio</a>
+        <a href="Paciente.html" class="nav-item">Pacientes</a>
+        <a href="citas.html" class="nav-item">Citas</a>
+        <a href="Reporte.html" class="nav-item">Reportes</a>
+        <a href="Configuración.html" class="nav-item">Configuración</a>
+        <button class="btn-logout" onclick="logout()">Cerrar Sesión</button>
+    </div>
+
+    <div class="main">
+        <h1>Reportes Médicos por Paciente</h1>
+
+        <div class="filtros">
+            <label for="pacienteSelect">Seleccione un paciente:</label>
+            <select id="pacienteSelect">
+                <option value="">-- Todos los pacientes --</option>
+            </select>
+        </div>
+
+        <table id="tablaReportes">
+            <thead>
+                <tr>
+                    <th>Paciente</th>
+                    <th>DNI</th>
+                    <th>Fecha</th>
+                    <th>Médico</th>
+                    <th>Motivo</th>
+                    <th>Acciones</th> 
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+
+    <script src="Reportes.js"></script>
+</body>
+</html>

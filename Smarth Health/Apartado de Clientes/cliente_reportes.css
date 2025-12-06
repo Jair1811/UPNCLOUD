@@ -1,0 +1,121 @@
+/* ======== GENERAL ======== */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f5f7fb;
+    display: flex;
+    height: 100vh;
+}
+
+/* ======== SIDEBAR ======== */
+.sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 220px;
+    height: 100vh;
+    background-color: #0b2447;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    box-shadow: 3px 0 10px rgba(0,0,0,0.15);
+}
+
+.sidebar h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 22px;
+}
+
+.nav-item {
+    display: block;
+    padding: 12px;
+    margin-bottom: 8px;
+    background-color: transparent;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 15px;
+}
+
+.nav-item:hover {
+    background-color: #1e2c3a;
+}
+
+.active {
+    background-color: #19376d !important;
+}
+
+.btn-logout {
+    margin-top: 20px;
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background: #e74c3c;
+    color: white;
+    cursor: pointer;
+}
+
+.btn-logout:hover {
+    background-color: #c0392b;
+}
+
+/* ======== MAIN CONTENT ======== */
+.main {
+    margin-left: 220px; /* IMPORTANTE para que no se meta debajo del sidebar */
+    flex: 1;
+    padding: 40px;
+    overflow-y: auto;
+}
+
+.main h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 28px;
+    color: #0b2447;
+}
+
+/* ======== REPORTES ======== */
+.reportes-container {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.reporte-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    border-left: 5px solid #19376d;
+    transition: transform 0.2s ease;
+}
+
+.reporte-card:hover {
+    transform: translateY(-3px);
+}
+
+.reporte-card h3 {
+    margin-top: 0;
+    font-size: 20px;
+    color: #19376d;
+}
+
+.reporte-card p {
+    margin: 6px 0;
+    font-size: 15px;
+    color: #333;
+}
+
+.mensaje {
+    text-align: center;
+    color: #777;
+    margin-top: 20px;
+    font-size: 16px;
+}
